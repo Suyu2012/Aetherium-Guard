@@ -1,0 +1,5 @@
+{
+  "name": "Aetherium Guard: AI Debris Removal",
+  "description": "An AI-powered dashboard to visualize, analyze, and generate removal plans for active space debris in Earth's orbit. Users can select debris from a 2D orbital map and leverage a generative AI to create a detailed mission plan, including risk analysis and recommended removal methods.",
+  "requestFramePermissions": []
+}
